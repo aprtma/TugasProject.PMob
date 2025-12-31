@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "871344961084",
+    "firebase_url": "https://transjogja-7ed37-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "transjogja-7ed37",
+    "storage_bucket": "transjogja-7ed37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871344961084:android:1338290dfe12669b6a7539",
+        "android_client_info": {
+          "package_name": "com.adityap.project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWiRuXvR6in_btMNhGB29Y_S03sDD3Ses"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
